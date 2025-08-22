@@ -1,0 +1,65 @@
+{
+  "testuser": {
+    "passwordHash": "$2b$10$fSNsgaBDQ3Yg.bznrmQBCOScmsC5m2cru2T2HBYwTgWlOSvw5JYXK",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 50,
+        "max": 300
+      }
+    }
+  },
+  "owen1199": {
+    "passwordHash": "$2b$10$XxgSGbDGMCXjSpG8hMdPre/P.MzJdBQU1tWkfEQCVXJbvfpOdr3PO",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 53.22,
+        "max": 253.22
+      }
+    }
+  },
+  "olo": {
+    "passwordHash": "$2b$10$lKGCoxS1KzsvkgoA07UYYetqxoAhmgi0FNzojN5zlStrqUUaHo55.",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 35.42,
+        "max": 235.42
+      }
+    }
+  },
+  "owen123": {
+    "passwordHash": "$2b$10$WLalW5THgd9HmckT68fAgOcxhCDMDw17eRvTkBc5DvcwRPed7gZhC",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 90.47,
+        "max": 290.47
+      }
+    }
+  },
+  "zenny": {
+    "passwordHash": "$2b$10$/nNubAJxIFANS28yrWAAM.EsWxtXS.79.nGaE8S9hTiurefJ4ShCG",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 195.36,
+        "max": 395.36
+      }
+    }
+  },
+  "pop": {
+    "passwordHash": "$2b$10$39y0Nxm9kl7oWCHVBUwuw.vRXIoXRvflyDBPXnxyYSZlJapu3b1CK",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 45.42,
+        "max": 245.42
+      }
+    }
+  },
+  "dean": {
+    "passwordHash": "$2b$10$9D8n1psOf5kuyAhou55IcefbLDW9BNLD0abVtRDLRd2P59o020QBG",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 70.44,
+        "max": 270.44
+      }
+    }
+  }
+}

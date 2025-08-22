@@ -1,0 +1,29 @@
+{
+  "testuser": {
+    "passwordHash": "$2b$10$fSNsgaBDQ3Yg.bznrmQBCOScmsC5m2cru2T2HBYwTgWlOSvw5JYXK",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 50,
+        "max": 300
+      }
+    }
+  },
+  "owen1199": {
+    "passwordHash": "$2b$10$XxgSGbDGMCXjSpG8hMdPre/P.MzJdBQU1tWkfEQCVXJbvfpOdr3PO",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 53.22,
+        "max": 253.22
+      }
+    }
+  },
+  "olo": {
+    "passwordHash": "$2b$10$lKGCoxS1KzsvkgoA07UYYetqxoAhmgi0FNzojN5zlStrqUUaHo55.",
+    "keystrokeTemplate": {
+      "avgDownDownLatency": {
+        "min": 35.42,
+        "max": 235.42
+      }
+    }
+  }
+}
